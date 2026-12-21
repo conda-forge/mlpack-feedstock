@@ -1,4 +1,4 @@
-{% set version = "4.8.0" %}
+{% set version = "4.9.0" %}
 
 package:
   name: mlpack
@@ -6,7 +6,7 @@ package:
 
 source:
   url: http://www.mlpack.org/files/mlpack-{{ version }}.tar.gz
-  sha256: 0ab06e5c506c7ed5f072faa4c04477c65624e4a1ff62eee8c0d996ef850ec51c
+  sha256: f129566bc61a88b9af5fa93543c24763d36cd18f95e72f4453f2ee3eefb2cd5f
   patches:
     - py_ccache_fix.patch
 
