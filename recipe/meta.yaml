@@ -7,8 +7,6 @@ package:
 source:
   url: http://www.mlpack.org/files/mlpack-{{ version }}.tar.gz
   sha256: f129566bc61a88b9af5fa93543c24763d36cd18f95e72f4453f2ee3eefb2cd5f
-  patches:
-    - py_ccache_fix.patch
 
 build:
   number: 0
